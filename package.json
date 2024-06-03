@@ -1,0 +1,47 @@
+{
+  "name": "nuxt-ari-summit-2020",
+  "version": "1.0.0",
+  "description": "My riveting Nuxt.js project",
+  "author": "cschweda",
+  "private": true,
+  "scripts": {
+    "dev": "node generateManifest.js && nuxt --port=8000 -o",
+    "build": "node generateManifest.js && nuxt build",
+    "start": "nuxt start",
+    "generate": "node generateManifest.js && nuxt generate",
+    "lint": "eslint --ext .js,.vue --ignore-path .gitignore .",
+    "lintfix": "eslint --fix --ext .js,.vue --ignore-path .gitignore .",
+    "deploy": "node generateManifest.js && nuxt build && nuxt export",
+    "serve": "nuxt serve",
+    "scripts": "node generateManifest.js",
+    "precommit": "npm run lint",
+    "generate:serve": "node generateManifest.js && nuxt generate && nuxt serve"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.12.2",
+    "cross-env": "^7.0.3",
+    "front-matter": "^4.0.2",
+    "markdown-it": "^11.0.1",
+    "markdown-it-attrs": "^3.0.3",
+    "markdown-it-footnote": "^3.0.2",
+    "markdown-it-link-attributes": "^3.0.0",
+    "markdown-it-link-target": "^1.0.2",
+    "markdown-it-named-headers": "0.0.4",
+    "nuxt": "^2.14.5",
+    "vue-browser-detect-plugin": "^0.1.13",
+    "vue-scrollto": "^2.20.0",
+    "vuetify": "1.5.24"
+  },
+  "devDependencies": {
+    "babel-eslint": "^10.1.0",
+    "eslint": "^7.20.0",
+    "eslint-config-prettier": "^8.0.0",
+    "eslint-loader": "^4.0.2",
+    "eslint-plugin-prettier": "3.3.1",
+    "eslint-plugin-vue": "^7.6.0",
+    "nodemon": "^2.0.7",
+    "prettier": "2.2.1",
+    "stylus": "^0.54.8",
+    "stylus-loader": "^3.0.2"
+  }
+}
